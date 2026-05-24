@@ -4,6 +4,26 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
+  company: "Penthara Tech",
+  role: "Software Engineer Intern",
+  period: "Oct 2025 — Present",
+  location: "Mohali, Punjab",
+
+  description:
+    "Contributing to MERN stack applications with a focus on responsive frontend development, scalable backend services, API integrations, and workflow automation for enterprise solutions.",
+
+  tech: [
+    "MongoDB",
+    "Express.js",
+    "React",
+    "Node.js",
+    "Tailwind CSS",
+  ],
+
+  gradient:
+    "from-violet-500/20 to-fuchsia-500/20",
+},
+  {
     company: "Sensation Software Solutions",
     role: "Software Engineer Intern",
     period: "Jun 2025 — Aug 2025",
