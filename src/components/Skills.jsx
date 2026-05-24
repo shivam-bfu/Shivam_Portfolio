@@ -252,7 +252,7 @@ function SkillCard({ skill, index }) {
               transition={{ type: "spring", stiffness: 300 }}
               style={{ color: skill.accent, fontSize: 16 }}
             >
-              ↗
+              
             </motion.span>
           </div>
         </div>
