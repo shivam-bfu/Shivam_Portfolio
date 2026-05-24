@@ -273,9 +273,9 @@ function ProjectCard({ project, index }) {
                     transition: "all 0.3s",
                   }}
                 >
-                  →
+                  
                 </span>
-                View Project
+              
               </motion.button>
             </div>
           </div>
